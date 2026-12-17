@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Demonstração isolada do Painel de Equipamentos, com dados fictícios e sem conexão com dispositivos reais.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#173c5b">
+  <title>Painel de Equipamentos | Demonstração</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="painel-demo.css">
+  <script src="painel-demo.js" defer></script>
+</head>
+<body class="panel-demo">
+  <div class="demo-banner">DEMONSTRAÇÃO INTERATIVA · DADOS FICTÍCIOS · SEM CONEXÃO COM DISPOSITIVOS</div>
+  <header>
+    <a class="brand" href="index.html" aria-label="Heitor Tobias, início">ht<span>.</span></a>
+    <div class="header-tools">
+      <label class="theme-control"><span aria-hidden="true">◐</span><span class="sr-only">Tema de aparência</span><select aria-label="Tema de aparência" data-theme-select><option value="system">Sistema</option><option value="light">Claro</option><option value="dark">Escuro</option></select></label>
+      <a class="text-link" href="projetos.html#painel-equipamentos">← Voltar aos projetos</a>
+    </div>
+  </header>
+  <main class="panel-demo-main">
+    <section class="panel-demo-intro">
+      <p class="eyebrow">PAINEL DE EQUIPAMENTOS / SIMULAÇÃO LOCAL</p>
+      <h1>Uma visão clara<br>dos equipamentos<span>.</span></h1>
+      <p>Explore uma amostra interativa de um painel responsivo de monitoramento. Os dados abaixo foram inventados para esta demonstração.</p>
+      <div class="panel-demo-chips"><span>Catálogo organizado</span><span>Leituras sob demanda</span><span>Acesso por unidade</span></div>
+    </section>
+    <section class="panel-board" aria-label="Demonstração do painel">
+      <div class="panel-board-head">
+        <div><p class="eyebrow">VISÃO GERAL</p><h2>Equipamentos</h2><p>Confira o estado da amostra e experimente os filtros.</p></div>
+        <button class="button" type="button" data-refresh>Simular atualização ↻</button>
+      </div>
+      <div class="panel-summary" aria-label="Resumo fictício">
+        <article><span>Equipamentos</span><strong data-total>4</strong><small>na amostra</small></article>
+        <article><span>Em operação</span><strong data-online>2</strong><small>leitura simulada</small></article>
+        <article><span>Precisam de atenção</span><strong data-attention>1</strong><small>exemplo fictício</small></article>
+      </div>
+      <div class="panel-controls">
+        <label>Buscar equipamento<input type="search" data-search placeholder="Ex.: sensor de pressão" autocomplete="off"></label>
+        <label>Unidade<select data-unit><option value="all">Todas as unidades</option><option>Unidade Norte</option><option>Unidade Central</option></select></label>
+        <label>Estado<select data-status><option value="all">Todos os estados</option><option value="online">Em operação</option><option value="attention">Atenção</option><option value="offline">Sem leitura</option></select></label>
+      </div>
+      <div class="equipment-list" data-list aria-live="polite"></div>
+      <p class="panel-feedback" role="status" aria-live="polite" data-feedback>Esta amostra funciona somente nesta página. Nenhuma rede, conta ou equipamento é acessado.</p>
+    </section>
+    <section class="panel-demo-foot"><div><span class="eyebrow">TECNOLOGIAS</span><p>Node.js · JavaScript · HTML · CSS · Integração com IoT</p></div><a href="https://github.com/heitor2503/painel-equipamentos" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub ↗</a></section>
+  </main>
+  <footer><span>Portfólio de Heitor Machado Tobias</span><a href="projetos.html#painel-equipamentos">Voltar à descrição do projeto ↑</a></footer>
+</body>
+</html>
